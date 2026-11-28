@@ -45,9 +45,13 @@ h3 {
 .section-header {
   width: 70%;
 }
+.section-header p {
+  font-size: 18px;
+}
 body,
 p {
   font-family: "Open Sans", sans-serif;
+  line-height: 1.75em;
 }
 ul {
   list-style: none; /* Removes the bullet points */
@@ -437,27 +441,132 @@ header .carousel-item-caption {
 /* </testimonial> */
 /* ------------------------------------------------------------ */
 /* achivments */
-#achivments h5{
+#achivments h5 {
   font-weight: 700;
   font-size: 45px;
   line-height: 45px;
 }
-#achivments{
+#achivments {
   background-color: #1f1f1f;
 }
-#achivments h6{
+#achivments h6 {
   font-size: 14px;
   line-height: 14px;
 }
-#achivments i{
+#achivments i {
   font-size: 45px;
   line-height: 45px;
   color: var(--main-color);
 }
-.achivment{
+.achivment {
   border-right: 1px solid #333;
 }
 /* </achivments> */
+/* ------------------------------------------------------------ */
+/* blog */
+#blog {
+  background-color: var(--bg-main-color);
+}
+#blog .container {
+  width: 75%;
+}
+#blog .badge {
+  top: 10%;
+  right: 0;
+  background-color: var(--main-color);
+}
+.blog-img {
+  cursor: pointer;
+}
+.blog-layer {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  background-color: rgba(256, 256, 256, 0.4);
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.blog-img .card-img-top {
+  transition: transform 0.5s;
+}
+#blog .blog-date p {
+  font-size: 12px;
+  font-weight: 600;
+  color: #999;
+}
+#blog .card a {
+  color: #444;
+  cursor: pointer;
+  transition: color 0.5s;
+}
+#blog .card-title {
+  font-size: 24px;
+  line-height: 24px;
+  color: #282828;
+  font-weight: 600;
+}
+#blog .card-text {
+  font-size: 14px;
+}
+#blog .last-link {
+  color: var(--main-color);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  transition: color 0.5s;
+}
+/* </blog> */
+/* ------------------------------------------------------------ */
+/* prices */
+#prices {
+  background-image: url(../images/pricing.jpg);
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+}
+.prices-dark-layer {
+  background-color: rgba(0, 0, 0, 0.5);
+}
+#prices .section-title::after {
+  background-color: white;
+}
+#prices .card-header {
+  background-color: #f0f0f0;
+}
+#prices .card-header h5 {
+  font-size: 24px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+#prices .card-header p sup {
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 45px;
+  vertical-align: top;
+}
+#prices .card-header p {
+  color: #444;
+  font-weight: 700;
+  font-size: 70px;
+  line-height: 70px;
+}
+#prices .card-header .duration {
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+/* #prices .card-header:hover h5,
+p,
+p sup,
+.duration {
+  color: var(--main-color);
+} */
+/* </prices> */
+/* ------------------------------------------------------------ */
+/* logos */
+
+/* </logos> */
 /* ------------------------------------------------------------ */
 /* contact */
 #contact {
@@ -490,6 +599,10 @@ header .carousel-item-caption {
   font-size: 20px;
 }
 /* </contact> */
+/* ------------------------------------------------------------ */
+/* map */
+
+/* </map> */
 /* ------------------------------------------------------------ */
 /* footer */
 /* </footer> */
@@ -558,16 +671,36 @@ header .carousel-control-next:hover .layer {
   opacity: 1;
   cursor: pointer;
 }
+/* blog hover */
+.blog-img:hover .blog-layer {
+  opacity: 1;
+}
+.blog-img:hover .card-img-top {
+  transform: scale(1.1);
+}
+#blog .last-link:hover {
+  color: #444;
+}
+#blog .card a:hover {
+  color: var(--main-color);
+}
 /* ------------------------------------------------------------ */
 /* Responsive */
+@media screen and (max-width: 1200px) {
+  /* blog */
+  #blog .container {
+    width: 90%;
+  }
+}
 @media screen and (max-width: 992px) {
   /* general responcive */
   .section-header {
     width: 90%;
   }
-  .achivment{
-  border: none;
-}
+  /* achivments */
+  .achivment {
+    border: none;
+  }
 }
 @media screen and (max-width: 768px) {
   /* team responcive */
@@ -587,5 +720,9 @@ header .carousel-control-next:hover .layer {
   /* header responcive */
   header h1 {
     font-size: 2.5rem;
+  }
+  /* blog */
+  #blog .container {
+    width: 99%;
   }
 }
