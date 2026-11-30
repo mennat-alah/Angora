@@ -81,6 +81,7 @@ button {
 }
 /* ------------------------------------------------------------ */
 /* navbar */
+
 /* </navbar> */
 /* ------------------------------------------------------------------- */
 /* header */
@@ -532,6 +533,9 @@ header .carousel-item-caption {
 #prices .section-title::after {
   background-color: white;
 }
+#prices .card {
+  width: 90%;
+}
 #prices .card-header {
   background-color: #f0f0f0;
 }
@@ -539,6 +543,7 @@ header .carousel-item-caption {
   font-size: 24px;
   font-weight: 700;
   text-transform: uppercase;
+  transition: color 0.5s;
 }
 #prices .card-header p sup {
   font-weight: 700;
@@ -551,21 +556,77 @@ header .carousel-item-caption {
   font-weight: 700;
   font-size: 70px;
   line-height: 70px;
+  transition: color 0.5s;
 }
 #prices .card-header .duration {
   font-size: 12px;
   letter-spacing: 1px;
 }
-/* #prices .card-header:hover h5,
-p,
-p sup,
-.duration {
-  color: var(--main-color);
+#prices .card-footer {
+  background-color: black;
+  color: white;
+  transition: background-color 0.5s;
+}
+#prices li {
+  font-size: 14px;
+  line-height: 1.75em;
+}
+#prices .special-card {
+  transform: scale(1.1);
+  z-index: 5;
+}
+#prices .special-card .card-header {
+  color: white;
+  background-color: var(--main-color);
+  z-index: 1;
+}
+#prices .special-card .card-header p {
+  color: white;
+  background-color: var(--main-color);
+}
+#prices .card-badge {
+  position: absolute;
+  top: 20px;
+  left: -45px;
+  width: 190px;
+  padding: 12px 0;
+  transform: rotate(-45deg);
+  text-align: center;
+  box-shadow: 0 5px 8px rgba(0, 0, 0, 0.25);
+  z-index: 7;
+}
+#prices .card-badge span {
+  display: block;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+/* Folded extensions behind the ribbon */
+/* #prices .card-badge::before,
+#prices .card-badge::after {
+  content: "";
+  position: absolute;
+  bottom: -8px;
+  border-top: 8px solid #111416;
+  z-index: -1;
+}
+
+#prices .card-badge::before {
+  left: 0;
+  border-left: 8px solid transparent;
+}
+
+#prices .card-badge::after {
+  right: 0;
+  border-right: 8px solid transparent;
 } */
+
 /* </prices> */
 /* ------------------------------------------------------------ */
 /* logos */
-
+#logos img {
+  margin: auto;
+  text-align: center;
+}
 /* </logos> */
 /* ------------------------------------------------------------ */
 /* contact */
@@ -600,11 +661,62 @@ p sup,
 }
 /* </contact> */
 /* ------------------------------------------------------------ */
-/* map */
-
-/* </map> */
-/* ------------------------------------------------------------ */
 /* footer */
+footer {
+  background-color: #222;
+  color: #b0b0b0;
+}
+.footer-bg {
+  background-image: url(../images/dotted-map.png);
+  background-repeat: repeat;
+  background-size: contain;
+}
+footer h5 {
+  font-size: 20px;
+  line-height: 20px;
+  color: white;
+}
+footer li{
+  font-size: 14px;
+  line-height: 1.75em;
+  margin: 8px 0;
+}
+footer a{
+  color: #b0b0b0;
+  transition: color 0.5s;
+}
+footer button{
+  color: #b0b0b0 !important;
+  border: 1px solid #b0b0b0 !important;
+  transition: color 0.5s , border 0.5s;
+}
+footer button:hover{
+  color: var(--main-color) !important;
+  border: 1px solid var(--main-color)  !important;
+}
+footer a:hover{
+  color: var(--main-color);
+}
+.footer-copyrights{
+  background-color: #1a1a1a;
+}
+.footer-copyrights a{
+  color: white;
+  transition: color 0.5s;
+}
+.footer-copyrights p{
+  color: #b0b0b0;
+}
+.footer-copyrights span{
+  color: white;
+  transition: color 0.5s;
+}
+.footer-copyrights a:hover{
+  color: var(--main-color);
+}
+.footer-copyrights span:hover{
+  color: var(--main-color);
+}
 /* </footer> */
 /* ------------------------------------------------------------ */
 /* hover */
@@ -684,6 +796,16 @@ header .carousel-control-next:hover .layer {
 #blog .card a:hover {
   color: var(--main-color);
 }
+/* prices hover */
+#prices .card:not(.special-card):hover h5 {
+  color: var(--main-color);
+}
+#prices .card:not(.special-card):hover p {
+  color: var(--main-color);
+}
+#prices .card-footer:hover {
+  background-color: var(--main-color);
+}
 /* ------------------------------------------------------------ */
 /* Responsive */
 @media screen and (max-width: 1200px) {
@@ -714,6 +836,10 @@ header .carousel-control-next:hover .layer {
   .suggestions-elements button {
     margin: 20px;
     margin-bottom: 0;
+  }
+  .footer-copyrights-content{
+    display: block !important;
+    text-align: center;
   }
 }
 @media screen and (max-width: 576px) {
