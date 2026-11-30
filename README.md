@@ -52,9 +52,6 @@ Angora/
 └── images/
     └── Website images and assets
 ```
-
-*Note: The structure above represents the intended organization. Adjust filenames and folders to match the files in your repository.*
-
 ## JavaScript Functionality
 
 JavaScript is used to add interactivity and dynamically update parts of the website.
@@ -69,7 +66,7 @@ JavaScript is used to add interactivity and dynamically update parts of the webs
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/mennat-alah/Angora.git
 ```
 
 ### 2. Open the project
@@ -111,5 +108,5 @@ This project was created for front-end development practice and learning purpose
 
 ---
 
-**Developed by:** [Your Name]
+**Developed by:** Engineer Mennat-Alah Mahmoud
 
